@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Intro Page</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Manual Improvement: Custom Font -->
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-900 text-white flex items-center justify-center min-h-screen">
+
+  <!-- HERO SECTION -->
+  <section class="text-center px-6 py-10">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+      Hi, I'm Kareem Aliameen
+    </h1>
+
+    <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-xl mx-auto">
+      Aspiring Frontend Developer passionate about building clean, fast, and responsive web experiences.
+    </p>
+
+    <button id="projectBtn"
+      class="px-6 py-3 bg-purple-600 hover:bg-purple-700 transition rounded-lg text-white font-semibold text-lg">
+      View My Projects
+    </button>
+  </section>
+
+  <!-- Simple JS -->
+  <script>
+    const btn = document.getElementById("projectBtn");
+    btn.addEventListener("click", () => {
+      alert("Projects coming soon! 🚀");
+    });
+  </script>
+
+</body>
+</html>
